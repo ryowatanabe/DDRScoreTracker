@@ -5,7 +5,7 @@
 Chrome Extension (Manifest V3) that collects and tracks DanceDanceRevolution scores from the DDR World official website. Built with **TypeScript**, Vue 3, webpack, and Jest.
 
 - **Version**: `package.json` の `version` を参照（ここには書かない。リリースのたびに陳腐化するため）
-- **Node requirement**: >=24.0.0 (`package.json` の `engines`)
+- **Node requirement**: >=24.11.0 (`package.json` の `engines`)
 - **Package manager**: Yarn 4.x (Berry)
 
 ## Commands

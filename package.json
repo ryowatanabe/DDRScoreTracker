@@ -5,13 +5,13 @@
   "author": "Ryo Watanabe (https://github.com/ryowatanabe)",
   "license": "MIT",
   "engines": {
-    "node": ">=24.0.0"
+    "node": ">=24.11.0"
   },
   "packageManager": "yarn@4.19.0",
   "devDependencies": {
-    "@babel/core": "7.29.7",
-    "@babel/preset-env": "7.29.7",
-    "@babel/preset-typescript": "7.29.7",
+    "@babel/core": "8.1.5",
+    "@babel/preset-env": "8.1.5",
+    "@babel/preset-typescript": "8.1.5",
     "@playwright/test": "1.65.1",
     "@tailwindcss/postcss": "4.3.5",
     "@types/chrome": "0.3.8",
