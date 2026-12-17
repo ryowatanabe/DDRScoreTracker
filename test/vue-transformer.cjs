@@ -81,7 +81,8 @@ module.exports = {
     });
 
     // Build Babel presets — add TypeScript preset for <script lang="ts">
-    const presets = [['@babel/preset-env', { targets: { node: 'current' } }]];
+    // Babel 8 keeps ESM by default (modules: 'auto'), so request CommonJS explicitly for Jest
+    const presets = [['@babel/preset-env', { targets: { node: 'current' }, modules: 'commonjs' }]];
     if (scriptInfo.isTypeScript) {
       presets.unshift(['@babel/preset-typescript']);
     }
